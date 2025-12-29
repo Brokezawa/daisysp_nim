@@ -1,0 +1,36 @@
+# Nim compiled files
+example
+advanced_example
+comprehensive_example
+test_mit
+test_dsp_utils
+examples/example
+examples/advanced_example
+examples/comprehensive_example
+tests/test_mit
+tests/test_dsp_utils
+*.exe
+*.out
+
+# Nim cache
+nimcache/
+.cache/
+/Users/zawa/.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dll
+*.dylib
